@@ -1,0 +1,80 @@
+.haedDiv{
+    width:100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 3%;
+}
+
+.haedDiv div{
+    width:90%;
+    display: flex;
+    flex-direction: column;
+}
+
+.newCreation{
+    width:fit-content;
+    padding: 1%;
+    margin-left: 75%;
+    background-color: rgb(33, 134, 33);
+    color:white;
+    text-decoration: none;
+}
+
+.tasksList{
+    width:100%;
+    height:80%;
+    overflow-y: scroll;
+    display: flex;
+    gap:2em;
+    flex-direction: column;
+    padding:1em;
+}
+
+.task{
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    border:2px solid red;
+}
+
+.taskHighlets{
+    width:100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.task h2{
+    display: inline-block;
+    margin:0px;
+}
+
+.task h4{
+    display:inline-block;
+    margin:0px;
+}
+
+.taskToogles{
+    width:100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.taskToogles button{
+    display: inline-block;
+}
+
+.modifyBtn{
+    background-color: orange;
+}
+
+.deleteBtn{
+    background-color: rgb(185, 30, 30);
+}
+
+

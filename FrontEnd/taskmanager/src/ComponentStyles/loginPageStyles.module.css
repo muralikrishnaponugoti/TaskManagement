@@ -1,0 +1,35 @@
+.loginForm {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+}
+
+.inputField {
+    height: 2rem;
+    border-radius: 2rem;
+    background-color: #e8f0fd;
+    margin-bottom: 4%;
+    font-size: x-large;
+    width: 100%;
+    border: none;
+    padding-left: 5%;
+}
+
+.loginForm button {
+    width: 105%;
+    background-color: rgb(17, 193, 122);
+    border: none;
+    border-radius: 2rem;
+    height: 2rem;
+}
+
+.loginForm hr {
+    width: 50%;
+}
+
+.loginForm a {
+    font-size: larger;
+    font-weight: 700;
+}

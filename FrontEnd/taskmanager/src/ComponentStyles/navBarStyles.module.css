@@ -1,0 +1,39 @@
+.navBar{
+    height:3rem;
+    width:100%;
+    background-color: aqua;
+    opacity: 0.5;
+}
+
+.navBar div{
+    height:100%;
+    width:100%;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    text-align: center;
+}
+
+.heading{
+    font-size: xx-large;
+    display: inline-block;
+    text-align: center;
+}
+
+.logInOut{
+    width:fit-content;
+    height:50%;
+}
+
+.logIn{
+    border:2px solid rgb(157, 157, 40);
+    background-color: green;
+    color:white
+}
+
+.logOut{
+    border:2px solid red;
+    background-color: red;
+    color:black;
+}
+
